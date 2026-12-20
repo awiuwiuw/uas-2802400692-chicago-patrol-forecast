@@ -20,7 +20,7 @@ Chicago Police Department district commanders have to split a limited pool of pa
 - **Source:** City of Chicago, *Crimes - 2001 to Present* (dataset `ijzp-q8t2`), Chicago Data Portal: https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2
 - **Licence:** City of Chicago Data Portal Terms of Use: https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html. The dashboard footer carries the disclaimer the terms require.
 - **File used:** `data/raw/chicago_crimes_raw.csv.gz` (13.5 MB), a portal export covering 4 Aug 2024 to 26 Nov 2026 (554,222 rows, 10 columns). The export stopped at 4 Aug 2024 because of a server error; the five error-message lines at the end of the file are removed in preprocessing.
-- The portal is updated daily, so a new download would give slightly different numbers. The notebook therefore uses the stored file and only calls the API if the file is missing.
+- The portal is updated daily, so a new download would give slightly different numbers. The notebook therefore uses the stored file. If the file is missing (for example in a new Google Drive copy), it first copies the same file from this repository, checked by its SHA-256, and only calls the API if that fails.
 - Real, public data. No synthetic or AI-generated records.
 
 ## Key questions
